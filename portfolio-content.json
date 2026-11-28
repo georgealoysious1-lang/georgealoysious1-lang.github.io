@@ -7,5 +7,19 @@
   "githubUsername": "",
   "languages": "Malayalam, English, Hindi",
   "available": true,
-  "projects": []
+  "projects": [
+    {
+      "id": "esp32-oscilloscope",
+      "title": "ESP32 Oscilloscope",
+      "category": "Electronics",
+      "subtitle": "In progress · In collaboration with Devanath",
+      "description": "Building an oscilloscope around an ESP32 to capture and display electronic signals. This project is in progress, in collaboration with Devanath. Photos, code, and results will be added as the build develops.",
+      "challenge": "Capture electronic signals and display a readable waveform using an ESP32.",
+      "approach": "The build is underway. Photos, code, and tested results will be shared as the project progresses.",
+      "stack": "ESP32",
+      "url": "",
+      "art": "circuit",
+      "sample": false
+    }
+  ]
 }
