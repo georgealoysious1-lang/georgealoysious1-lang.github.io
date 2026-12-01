@@ -22,7 +22,7 @@
     button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
     button.setAttribute('aria-pressed', String(dark));
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#000000' : '#0000f2');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#000000' : '#000061');
   }
 
   function syncPreference() {
