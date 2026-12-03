@@ -81,11 +81,12 @@ html[data-theme="dark"] .theme-toggle:focus-visible { outline-color: #ffffff; }
 html[data-theme="dark"] :is(.hero-poster, .chapter-poster img, .closing-art, .contact-metal-mark) { filter: grayscale(1); }
 
 .hero-portrait {
-  position: absolute;
+  position: relative;
   z-index: 2;
-  right: 1%;
-  bottom: 15%;
-  width: clamp(140px, 15vw, 200px);
+  right: auto;
+  bottom: auto;
+  justify-self: center;
+  width: clamp(200px, 23vw, 312px);
   margin: 0;
   padding: 5px;
   border: 1px solid #ffffff55;
@@ -101,5 +102,6 @@ html[data-theme="dark"] :is(.hero-poster, .chapter-poster img, .closing-art, .co
 }
 html[data-theme="dark"] .hero-portrait { background: #0a0a0a; border-color: #555; }
 @media (width <= 670px) {
-  .hero-portrait { width: 104px; padding: 4px; right: 0; bottom: 32px; }
+  .hero-portrait { width: min(200px, 58vw); padding: 4px; align-self: center; margin-top: 20px; }
 }
+.portfolio .engineer-hero > .hero-poster { display: none; }
