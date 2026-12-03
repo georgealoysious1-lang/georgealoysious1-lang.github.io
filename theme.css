@@ -79,3 +79,27 @@ html[data-theme="dark"] .theme-toggle:focus-visible { outline-color: #ffffff; }
 @media (prefers-reduced-motion: reduce) { .theme-toggle { transition: none; } }
 
 html[data-theme="dark"] :is(.hero-poster, .chapter-poster img, .closing-art, .contact-metal-mark) { filter: grayscale(1); }
+
+.hero-portrait {
+  position: absolute;
+  z-index: 2;
+  right: 1%;
+  bottom: 15%;
+  width: clamp(140px, 15vw, 200px);
+  margin: 0;
+  padding: 5px;
+  border: 1px solid #ffffff55;
+  border-radius: 10px;
+  background: #f2f2f2;
+  box-shadow: 0 12px 32px #00000030;
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+html[data-theme="dark"] .hero-portrait { background: #0a0a0a; border-color: #555; }
+@media (width <= 670px) {
+  .hero-portrait { width: 104px; padding: 4px; right: 0; bottom: 32px; }
+}
